@@ -199,7 +199,7 @@ global.levelCatalog =
             //Ameaça rápida
             {type: "enemy06", gridX: 2, gridY: 6, actions: ["moveLeft","moveBottom", "moveBottom"]},
         ],
-        stock       : {moveRight: 1, moveTop: 1, moveLeft: 1, dash: 1, tripleShot: 0},
+        stock       : {moveRight: 1, moveTop: 1, moveLeft: 1, dash: 1, tripleShot: 1},
         gridSize    : 9,
         playerSpawn : {gridX: 4, gridY: 7},
         qtSlot      : 2, // +2
