@@ -1,0 +1,1 @@
+camera_set_mode("free");

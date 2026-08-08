@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_gameFlow",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_gameFlow",
+  "parent":{
+    "name":"ScreenAnnouncement",
+    "path":"folders/GridshiftProject/ScreenAnnouncement.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

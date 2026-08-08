@@ -1,0 +1,13 @@
+
+//---------------------ATENÇÃO---------------------//
+    Alguns sistemas no package de criação de jogos (GameCreation)
+depende de outro package como (GameFeel), segue abaixo esses sistemas
+dependentes desse outro package.
+//-------------------------------------------------//
+
+
+//--------  StarterScreen System  --------//
+
+depende dos efeitos de Tween do package de GameFeel
+
+//----------------------------------------//

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_mapProcedural",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_mapProcedural",
+  "parent":{
+    "name":"MapProcedural",
+    "path":"folders/GameCreation/MapProcedural.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

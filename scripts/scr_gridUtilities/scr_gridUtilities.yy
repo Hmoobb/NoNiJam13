@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_gridUtilities",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_gridUtilities",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/GridshiftProject/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

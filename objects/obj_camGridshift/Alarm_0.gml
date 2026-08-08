@@ -1,0 +1,1 @@
+zoomTarget = 1;

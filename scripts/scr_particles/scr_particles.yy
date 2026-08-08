@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_particles",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_particles",
+  "parent":{
+    "name":"Particles",
+    "path":"folders/GameFeel/Particles.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

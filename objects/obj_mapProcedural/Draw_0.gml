@@ -1,0 +1,1 @@
+mapGridDraw(grid, doors, roomId);

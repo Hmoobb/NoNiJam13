@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_globalUtilities",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_globalUtilities",
+  "parent":{
+    "name":"GameCreation",
+    "path":"folders/GameCreation.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

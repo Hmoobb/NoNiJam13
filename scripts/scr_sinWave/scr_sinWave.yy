@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_sinWave",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_sinWave",
+  "parent":{
+    "name":"SinWave",
+    "path":"folders/GameFeel/SinWave.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

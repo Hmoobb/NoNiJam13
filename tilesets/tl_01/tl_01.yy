@@ -1,0 +1,40 @@
+{
+  "$GMTileSet":"v1",
+  "%Name":"tl_01",
+  "autoTileSets":[
+    {"$GMAutoTileSet":"","%Name":"tl_01","closed_edge":false,"name":"tl_01","resourceType":"GMAutoTileSet","resourceVersion":"2.0","tiles":[8,9,10,11,20,21,22,23,32,33,34,35,44,45,46,47,],},
+  ],
+  "macroPageTiles":{
+    "SerialiseHeight":0,
+    "SerialiseWidth":0,
+    "TileSerialiseData":[],
+  },
+  "name":"tl_01",
+  "out_columns":7,
+  "out_tilehborder":2,
+  "out_tilevborder":2,
+  "parent":{
+    "name":"Map tl_01",
+    "path":"folders/GameCreation/Auto Tiles/Map tl_01.yy",
+  },
+  "resourceType":"GMTileSet",
+  "resourceVersion":"2.0",
+  "spriteId":{
+    "name":"spr_tl01",
+    "path":"sprites/spr_tl01/spr_tl01.yy",
+  },
+  "spriteNoExport":false,
+  "textureGroupId":{
+    "name":"Default",
+    "path":"texturegroups/Default",
+  },
+  "tileAnimationFrames":[],
+  "tileAnimationSpeed":15.0,
+  "tileHeight":16,
+  "tilehsep":0,
+  "tilevsep":0,
+  "tileWidth":16,
+  "tilexoff":0,
+  "tileyoff":0,
+  "tile_count":48,
+}

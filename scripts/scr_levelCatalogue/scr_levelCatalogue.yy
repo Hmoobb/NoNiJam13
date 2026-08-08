@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_levelCatalogue",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_levelCatalogue",
+  "parent":{
+    "name":"Level",
+    "path":"folders/GridshiftProject/Level.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

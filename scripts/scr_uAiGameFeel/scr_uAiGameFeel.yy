@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_uAiGameFeel",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_uAiGameFeel",
+  "parent":{
+    "name":"UnsCoisinhos",
+    "path":"folders/GridshiftProject/UnsCoisinhos.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

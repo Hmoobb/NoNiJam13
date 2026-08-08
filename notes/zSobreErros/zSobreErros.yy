@@ -1,0 +1,11 @@
+{
+  "$GMNotes":"v1",
+  "%Name":"zSobreErros",
+  "name":"zSobreErros",
+  "parent":{
+    "name":"GameCreation",
+    "path":"folders/GameCreation.yy",
+  },
+  "resourceType":"GMNotes",
+  "resourceVersion":"2.0",
+}

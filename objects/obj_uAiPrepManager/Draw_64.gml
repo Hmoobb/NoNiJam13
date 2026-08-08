@@ -1,0 +1,1 @@
+ui_create_wave_count();

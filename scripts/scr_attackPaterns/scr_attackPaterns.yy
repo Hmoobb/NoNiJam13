@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_attackPaterns",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_attackPaterns",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/GridshiftProject/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

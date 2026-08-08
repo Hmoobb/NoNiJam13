@@ -1,0 +1,1 @@
+drawDialogue(dialogue);
